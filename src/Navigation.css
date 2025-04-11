@@ -1,0 +1,68 @@
+/* Styles for the navigation container */
+.mainNav {
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  font-family: 'Arial', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styles */
+.mainNav .title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #f0f0f0;
+  transition: color 0.3s ease;
+}
+
+.mainNav .title:hover {
+  color: #6cab64; 
+}
+
+.mainNav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+
+.mainNav ul li {
+  margin: 0;
+}
+
+.mainNav ul li a {
+  color: #f0f0f0;
+  font-size: 1.1rem;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.mainNav ul li a:hover {
+  background-color: #6cab64; /* Green hover background */
+  color: #fff;
+}
+
+/* Animation for fade-in */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Add fade-in effect */
+.mainNav {
+  animation: fadeIn 1s ease-in-out;
+}
